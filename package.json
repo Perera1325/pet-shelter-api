@@ -1,0 +1,20 @@
+{
+  "name": "pet-shelter-api",
+  "version": "1.0.0",
+  "description": "Pet Shelter CRUD API",
+  "main": "app.js",
+ "scripts": {
+  "start": "node index.js",
+  "dev": "nodemon index.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
